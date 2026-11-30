@@ -1,10 +1,10 @@
-- 👋 Hi, I’m Siddhant Ojha
-- 👀 I’m interested in Coding and Sports
-- 🌱 I’m currently learning Machine Learning
-- 💞️ I’m looking to collaborate on projects
-- 📫 How to reach me Email --> siddhantojha17@gmail.com
+I'm a Data Scientist/Ai Engineer in Bangalore. I mostly work on agentic systems, LLM fine-tuning, GraphRAG, plus VLM compression and model porting.
 
-<!---
-SiddhantOjha17/SiddhantOjha17 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**On the side**
+- Researching how vision-language models make their predictions
+- Random projects here and there
+
+**Background**
+B.Tech in Data Science from NMIMS (2024). In October 2025 I ran a reinforcement learning workshop there.
+
+If you want to build something together or just talk ML, hit me up: [email]([siddhantojha17@gmail.com])
